@@ -3,347 +3,348 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<style>[hidden]{display:none!important}img{max-width:100%}body{margin:0}</style>
 <title>Delfina Fariña</title>
-<meta name="description" content="Delfina Fariña, fotografía y redes de música en Buenos Aires: recitales, artistas y backstage.">
+<meta name="description" content="Delfina Fariña, fotografía y redes de música en Buenos Aires: recitales, artistas, eventos y backstage.">
+<meta property="og:title" content="Delfina Fariña · Fotografía de música">
+<meta property="og:image" content="https://delfinafarina.com/vid/hero_desk_poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600;700&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Instrument+Serif:ital@1&family=Caveat:wght@700&display=swap">
 <style>
-/* Layout: reel de video a pantalla completa, después grilla editorial de trabajos con álbumes, archivo, sobre mí, proceso y contacto */
+/* Layout: video a pantalla completa, franja clara con títulos gruesos, grillas de fotos de borde a borde, sobre mí, cómo laburo, franja "hablemos" y pie oscuro */
 :root{
-  --bg:#0B0B0C; --surface:#151514; --fg:#EDE9E3; --muted:#8D8880; --line:#272522;
-  --accent:#6B1420; --accent2:#2FD6D0;
-  --sans:'Instrument Sans','Helvetica Neue',Helvetica,Arial,sans-serif;
+  --paper:#F5F4F0; --ink:#111111; --dark:#121212; --muted:#6F6C66; --muted-d:#8E8A84; --line:#DDDAD3; --line-d:#2A2A2A;
+  --bordo:#6B1420; --accent:#6B1420; --accent2:#2FD6D0;
+  --sans:'Jost','Futura','Century Gothic',system-ui,sans-serif;
   --serif:'Instrument Serif',Georgia,serif;
   --hand:'Caveat','Comic Sans MS',cursive;
-  --gut-l:max(16px, env(safe-area-inset-left, 0px));
-  --gut-r:max(16px, env(safe-area-inset-right, 0px));
-  --pad:clamp(16px,4vw,64px);
-  color-scheme:dark;
-}
-:root[data-look="papel"]{
-  --bg:#EEEAE3; --surface:#E4DFD6; --fg:#151413; --muted:#6B665E; --line:#D2CCC1;
-  --accent:#6B1420; --accent2:#0F8A85; color-scheme:light;
+  --gut:max(16px, env(safe-area-inset-left, 0px));
+  --gutr:max(16px, env(safe-area-inset-right, 0px));
+  --pad:clamp(16px,2.4vw,40px);
+  color-scheme:light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased;transition:background .4s,color .4s}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-img{display:block}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{padding-left:max(var(--pad), env(safe-area-inset-left, 0px));padding-right:max(var(--pad), env(safe-area-inset-right, 0px))}
-.label{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--bordo)}
-:root{--bordo:#6B1420}
-/* destacados: banda bordó que no pisa las otras líneas */
-.it,.hero h1 .it,.statement .it,.contact h2 .it,.it.acc{color:#F3ECE6!important;background:linear-gradient(var(--bordo),var(--bordo)) 0 60%/100% .78em no-repeat;padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.brand span{color:#F3ECE6!important;background:var(--bordo);padding:0 .25em;border-radius:3px}
-.it.acc{color:var(--accent)}
-h1,h2,h3{margin:0;font-weight:500;letter-spacing:-.03em;text-wrap:balance}
-.sec{padding-block:clamp(88px,11vw,168px)}
-.sec-head{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:flex-end;margin-bottom:clamp(36px,5vw,64px)}
-.sec-head h2{font-size:clamp(34px,4.6vw,68px);line-height:1}
-.sec-head .label{padding-bottom:8px}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--bordo);outline-offset:3px}
+.wrap{padding-left:max(var(--pad),var(--gut));padding-right:max(var(--pad),var(--gutr))}
+.lab{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;color:#F3ECE6;background:linear-gradient(var(--bordo),var(--bordo)) 0 60%/100% .78em no-repeat;padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.big{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;line-height:.9;margin:0}
 
 /* header */
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--bg)}
-.top{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;color:#fff;transition:background .35s,color .35s,padding .35s}
-.top.solid{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--fg);padding-block:12px;border-bottom:1px solid var(--line)}
-.brand{font-weight:600;font-size:16px;letter-spacing:-.01em}
-.brand span{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
-.top nav{display:flex;gap:28px;font-size:14px}
-.top nav a{padding-block:10px;opacity:.85}
-.top nav a:hover{opacity:1;color:var(--accent)}
-@media (max-width:720px){.top nav a:not(.keep){display:none}.top nav{gap:16px}}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:41;background:var(--ink)}
+.top{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding-block:14px;transition:background .3s,padding .3s}
+.top.solid{background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding-block:10px}
+.logo{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:15px;letter-spacing:.07em;text-transform:uppercase;padding:7px 11px 6px;line-height:1}
+.logo:hover{background:var(--bordo)}
+.burger{width:44px;height:44px;display:grid;place-content:center;gap:6px;background:transparent;border:0;cursor:pointer;padding:0;color:#fff}
+.top.solid .burger{color:var(--ink)}
+.burger i{display:block;width:26px;height:2px;background:currentColor;transition:transform .3s}
+.menu-open .burger i:first-child{transform:translateY(4px) rotate(45deg)}
+.menu-open .burger i:last-child{transform:translateY(-4px) rotate(-45deg)}
+.menu-open .burger{color:#fff}
+.menu{position:fixed;inset:0;z-index:39;background:var(--ink);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:4px;padding-top:80px;opacity:0;pointer-events:none;transition:opacity .35s}
+.menu-open .menu{opacity:1;pointer-events:auto}
+.menu a{font-size:clamp(40px,8vw,104px);font-weight:800;text-transform:uppercase;line-height:1;letter-spacing:-.01em;width:max-content;max-width:100%}
+.menu a:hover{color:var(--bordo)}
+.menu .lab{margin-top:28px;color:var(--muted-d)}
+.menu-open .top{background:transparent;backdrop-filter:none}
 
 /* hero */
-.hero{position:relative;height:min(100svh,1000px);min-height:560px;overflow:hidden;background:#000;color:#fff}
+.hero{position:relative;height:100svh;min-height:540px;overflow:hidden;background:#000;color:#fff}
 .hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 48%,rgba(0,0,0,.72) 100%)}
-.hero-in{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
-.hero .label{color:rgba(255,255,255,.75)}
-.hero h1{font-size:clamp(40px,6.4vw,104px);line-height:.95;margin-top:18px;max-width:14ch}
-.hero h1 .it{color:var(--bordo)}
-.hero-side{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
-.ghost{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;border:1px solid rgba(255,255,255,.4);border-radius:999px;font-size:14px;font-weight:500;color:#fff;background:rgba(0,0,0,.15);backdrop-filter:blur(6px);cursor:pointer;font-family:inherit}
-.ghost:hover{border-color:var(--accent);color:var(--accent)}
-.vbtn{width:44px;height:44px;padding:0;justify-content:center}
-@media (max-width:720px){.hero-in{grid-template-columns:1fr}.hero-side{flex-direction:row;align-items:center}}
-
-/* clientes */
-.clients{border-bottom:1px solid var(--line);padding-block:26px;display:flex;flex-wrap:wrap;gap:12px 40px;align-items:center}
-.clients ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 34px}
-.clients li{font-size:15px;font-weight:500;color:var(--fg);opacity:.72}
-
-/* trabajos */
-.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(14px,2vw,28px);row-gap:clamp(36px,4vw,56px)}
-.work{grid-column:span var(--span,4);margin-top:var(--drop,0);text-align:left;background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:14px;min-width:0}
-.work .ph{position:relative;overflow:hidden;aspect-ratio:var(--ar,4/5);background:var(--surface);max-width:100%}
-.work .ph img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);transition:transform 1.1s cubic-bezier(.2,.7,.2,1),filter .6s}
-.work:hover .ph img{transform:scale(1.035)}
-.work .more{position:absolute;right:14px;bottom:14px;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);padding:8px 12px;border-radius:999px;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s}
-.work:hover .more,.work:focus-visible .more{opacity:1;transform:none}
-.work .cap{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
-.work .cap b{font-size:clamp(17px,1.5vw,22px);font-weight:500;letter-spacing:-.015em}
-.work:hover .cap b{color:var(--accent)}
-.work .cap span{font-size:13px;color:var(--muted);text-align:right;white-space:nowrap}
-.work .cap small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
-@media (max-width:820px){
-  .work{grid-column:span 12;margin-top:0}
-  .work.sm{grid-column:span 6}
-  .work.sm .cap{flex-direction:column;gap:2px}
-  .work.sm .cap span{text-align:left}
+.hero::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.28)}
+.hero-row{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.hero-row span:nth-child(2){text-align:center}.hero-row span:nth-child(3){text-align:center}.hero-row span:nth-child(4){text-align:right}
+.hero-foot{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding-bottom:max(20px,env(safe-area-inset-bottom,0px))}
+.vbtn{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;cursor:pointer;font-size:12px}
+.vbtn:hover{border-color:#fff}
+@media (max-width:760px){
+  .hero-row{grid-template-columns:1fr;gap:10px;top:auto;bottom:96px;transform:none}
+  .hero-row span{text-align:left!important}
 }
 
-/* archivo */
-.arch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,64px);border-top:1px solid var(--line)}
-.arch .row{display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:14px;align-items:baseline;padding-block:15px;border-bottom:1px solid var(--line);transition:color .2s,padding .25s}
-.arch .row .n{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
-.arch .row .t{font-size:clamp(17px,1.5vw,21px);font-weight:500;letter-spacing:-.01em;min-width:0}
-.arch .row .v{font-size:13px;color:var(--muted);text-align:right}
-.arch .row.has:hover{color:var(--accent);padding-left:8px}
-@media (max-width:820px){.arch{grid-template-columns:1fr}.arch .row{grid-template-columns:2.2em minmax(0,1fr)}.arch .row .v{grid-column:2;text-align:left}}
-.peek{position:fixed;left:0;top:0;width:220px;aspect-ratio:4/5;z-index:25;pointer-events:none;opacity:0;transform:translate(16px,-50%) scale(.96);transition:opacity .2s,transform .2s;background:var(--surface) center/cover no-repeat;box-shadow:0 20px 50px rgba(0,0,0,.35)}
-.peek.show{opacity:1;transform:translate(16px,-50%) scale(1)}
-@media (hover:none){.peek{display:none}}
+/* bandas de título */
+.band{padding-block:clamp(22px,3vw,40px) clamp(18px,2.4vw,30px);display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.band h2{font-size:clamp(40px,6.4vw,96px)}
+.band .lab{color:var(--muted);padding-bottom:6px}
+
+/* grilla de trabajos */
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--paper)}
+.tiles.arch{grid-template-columns:repeat(6,minmax(0,1fr))}
+.tiles.arch .tile{grid-column:span 2}
+.tiles.arch .tile.s3{grid-column:span 3}
+.tiles.arch .tile.s6{grid-column:span 6;aspect-ratio:21/9}
+section{scroll-margin-top:60px}
+.tile{position:relative;display:block;width:100%;aspect-ratio:3/2;overflow:hidden;background:#1a1a1a;border:0;padding:0;cursor:pointer;color:#fff;text-align:left}
+.tile.wide{grid-column:1/-1;aspect-ratio:21/9}
+.tiles.arch .tile{aspect-ratio:4/5}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),opacity .35s}
+.tile:hover img{transform:scale(1.03)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 55%,rgba(0,0,0,.7) 100%);opacity:0;transition:opacity .35s}
+.tile .tag{position:absolute;top:14px;left:16px;z-index:2;opacity:0;transition:opacity .35s}
+.tile .ti{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s}
+.tile .ti b{font-size:clamp(22px,2.6vw,40px);font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:-.005em}
+.tiles.arch .tile .ti b{font-size:clamp(18px,1.8vw,26px)}
+.tile .ti small{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.tile .dots{position:absolute;right:16px;bottom:18px;z-index:2;display:flex;gap:5px;opacity:0;transition:opacity .35s}
+.tile .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.45)}
+.tile .dots i.on{background:#fff}
+.tile:hover::after,.tile:focus-visible::after{opacity:1}
+.tile:hover .tag,.tile:hover .ti,.tile:hover .dots,.tile:focus-visible .tag,.tile:focus-visible .ti,.tile:focus-visible .dots{opacity:1;transform:none}
+@media (hover:none){.tile::after,.tile .ti{opacity:1;transform:none}.tile .tag,.tile .dots{display:none}}
+@media (max-width:900px){.tiles.arch .tile{grid-column:span 3}.tiles.arch .tile.s6m{grid-column:span 6;aspect-ratio:3/2}}
+@media (max-width:640px){
+  .tiles{grid-template-columns:1fr}
+  .tile,.tile.wide{aspect-ratio:4/5}
+  .tiles.arch .tile,.tiles.arch .tile.s6,.tiles.arch .tile.s3{aspect-ratio:4/5;grid-column:span 3}
+  .tiles.arch .tile.s6m{grid-column:span 6;aspect-ratio:3/2}
+  .tiles.arch .tile .ti b{font-size:17px}
+  .tiles.arch .tile .ti small{font-size:10px}
+}
 
 /* sobre mí */
-.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,7vw,120px);align-items:center}
+.sec{padding-block:clamp(72px,9vw,140px)}
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,110px);align-items:center}
 @media (max-width:900px){.about{grid-template-columns:1fr}}
+.about .lab{color:var(--muted)}
+.statement{font-size:clamp(28px,3.3vw,48px);line-height:1.1;letter-spacing:-.01em;font-weight:500;margin:16px 0 28px}
+.bio{max-width:58ch;color:var(--muted);font-size:clamp(16px,1.15vw,18px)}
+.bio p{margin:0 0 14px}
+.services{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.services li{padding:13px 16px 13px 0;border-bottom:1px solid var(--line);font-weight:600;text-transform:uppercase;font-size:13px;letter-spacing:.05em}
+.stats{display:flex;flex-wrap:wrap;gap:20px 48px;margin-top:34px}
+.stats b{display:block;font-size:clamp(34px,3.4vw,50px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.stats span{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .stack{position:relative;height:min(70vh,640px);min-height:420px}
 .stack .cam{position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .6s;pointer-events:none}
 .stack .cam.cur{opacity:1;pointer-events:auto}
-.pola{background:#F4F1EB;padding:12px 12px 52px;box-shadow:0 26px 60px rgba(0,0,0,.35);position:relative;max-width:100%}
+.pola{background:#fff;padding:12px 12px 52px;box-shadow:0 22px 50px rgba(0,0,0,.18);position:relative;max-width:100%}
 .pola-txt{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-family:var(--hand);font-weight:700;font-size:24px;color:#1B1A18}
 .wrapc{position:relative;overflow:hidden}
 .wrapc>img{max-height:calc(min(70vh,640px) - 90px);max-width:100%;width:auto;height:auto;transition:filter .45s}
 .cam .lit{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .45s}
 .cam .lit img{width:100%;height:100%}
-.cam .lit .tint{position:absolute;inset:0;background:linear-gradient(135deg,var(--accent) 15%,var(--accent2) 85%);mix-blend-mode:color;opacity:.75}
+.cam .lit .tint{position:absolute;inset:0;background:linear-gradient(135deg,#FF6B2C 15%,var(--accent2) 85%);mix-blend-mode:color;opacity:.75}
 .cam .ring{position:absolute;border-radius:50%;pointer-events:none;border:2px dashed rgba(255,255,255,.85);animation:pulse 1.8s ease-out infinite}
 .cam .hot{position:absolute;border-radius:50%;background:transparent;border:0;padding:0;cursor:pointer}
-.cam .cue{position:absolute;transform:translate(-50%,calc(-100% - 10px));background:var(--accent);color:#111;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:999px;white-space:nowrap;pointer-events:none;transition:opacity .3s}
-.cam .cue::after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-bottom:0;border-top-color:var(--accent)}
+.cam .cue{position:absolute;transform:translate(-50%,calc(-100% - 10px));background:var(--bordo);color:#fff;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:999px;white-space:nowrap;pointer-events:none;transition:opacity .3s}
+.cam .cue::after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-bottom:0;border-top-color:var(--bordo)}
 .cam.on .wrapc>img{filter:grayscale(1) brightness(.7)}
 .cam.on .lit{opacity:1}
-.cam.on .ring{border:2px solid var(--accent);animation:none;box-shadow:0 0 24px 4px color-mix(in srgb,var(--accent) 55%,transparent),inset 0 0 22px 2px color-mix(in srgb,var(--accent2) 55%,transparent)}
+.cam.on .ring{border:2px solid #FF6B2C;animation:none;box-shadow:0 0 24px 4px rgba(255,107,44,.55),inset 0 0 22px 2px rgba(47,214,208,.55)}
 .cam.on .cue{opacity:0}
-@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 70%,transparent)}70%{box-shadow:0 0 0 18px transparent}100%{box-shadow:0 0 0 0 transparent}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(107,20,32,.6)}70%{box-shadow:0 0 0 18px transparent}100%{box-shadow:0 0 0 0 transparent}}
 .me-nav{position:absolute;left:0;right:0;bottom:-6px;display:flex;justify-content:center;gap:10px;z-index:4}
-.nb{font:inherit;font-size:17px;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:999px;width:44px;height:44px;cursor:pointer}
-.nb:hover{border-color:var(--accent);color:var(--accent)}
-.statement{font-size:clamp(28px,3.4vw,50px);line-height:1.08;letter-spacing:-.03em;font-weight:500;margin:18px 0 28px}
-.statement .it{color:var(--bordo)}
-.bio{max-width:58ch;color:var(--muted);font-size:clamp(16px,1.15vw,18px)}
-.bio p{margin:0 0 14px}
-.services{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
-.services li{padding:14px 0;border-bottom:1px solid var(--line);font-weight:500;padding-right:16px}
-.stats{display:flex;flex-wrap:wrap;gap:20px 48px;margin-top:36px}
-.stats div b{display:block;font-size:clamp(34px,3.4vw,48px);font-weight:500;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.stats div span{font-size:13px;color:var(--muted)}
+.nb{font-size:17px;background:transparent;color:var(--ink);border:1px solid var(--ink);border-radius:999px;width:44px;height:44px;cursor:pointer}
+.nb:hover{background:var(--ink);color:#fff}
 
-/* proceso */
-.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);padding-top:26px}
-@media (max-width:1000px){.steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.step{flex:0 0 min(68vw,280px);scroll-snap-align:start}}
-.step{position:relative;display:flex;flex-direction:column;gap:14px}
-.step .ph{aspect-ratio:3/4;overflow:hidden;background:var(--surface)}
+/* cómo laburo (oscuro) */
+.dark{background:var(--dark);color:#F2EFEA}
+.dark .band .lab{color:var(--muted-d)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);padding-top:34px;padding-bottom:clamp(64px,8vw,120px)}
+@media (max-width:1000px){.steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:64px}.step{flex:0 0 min(68vw,280px);scroll-snap-align:start}}
+.step{position:relative;display:flex;flex-direction:column;gap:12px}
+.step .ph{aspect-ratio:3/4;overflow:hidden;background:#222}
 .step .ph img{width:100%;height:100%;object-fit:cover}
 .step .clip{position:absolute;top:-24px;left:16px;width:28px;height:74px;z-index:2;filter:drop-shadow(0 3px 3px rgba(0,0,0,.45))}
-.step b{font-size:18px;font-weight:500;letter-spacing:-.01em}
-.step p{margin:0;color:var(--muted);font-size:14px}
+.step b{font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.step p{margin:0;color:var(--muted-d);font-size:14px}
 
-/* contacto */
-.contact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,96px);align-items:center;border-top:1px solid var(--line)}
-@media (max-width:820px){.contact{grid-template-columns:1fr}}
-.contact h2{font-size:clamp(56px,10vw,160px);line-height:.9;letter-spacing:-.045em}
-.contact h2 .it{color:var(--bordo)}
-.contact p{color:var(--muted);max-width:44ch;font-size:18px;margin:22px 0 30px}
-.mail{display:inline-block;font-size:clamp(22px,2.6vw,38px);font-weight:500;letter-spacing:-.02em;border-bottom:1px solid var(--line);padding-bottom:6px;user-select:all;word-break:break-all}
-.mail:hover{border-color:var(--accent)}
-.crow{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--line);border-radius:999px;font:inherit;font-size:14px;font-weight:500;color:var(--fg);background:transparent;cursor:pointer}
-.pill:hover{border-color:var(--accent);color:var(--accent)}
-.pola-c{margin:0;background:#F4F1EB;padding:12px 12px 14px;width:clamp(220px,22vw,320px);max-width:100%;transform:rotate(3deg);box-shadow:0 24px 50px rgba(0,0,0,.3);justify-self:center}
+/* franja hablemos */
+.cta{position:relative;min-height:min(70vh,620px);display:flex;align-items:center;justify-content:flex-end;overflow:hidden;color:#fff;background:#000}
+.cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.cta::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.62))}
+.cta .in{position:relative;z-index:2;max-width:520px;padding-block:64px}
+.cta p{font-size:clamp(24px,2.4vw,34px);font-weight:600;line-height:1.15;margin:0 0 22px}
+.pillw{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border:0;cursor:pointer}
+.pillw:hover{background:var(--bordo)}
+@media (max-width:640px){.cta{justify-content:flex-start;align-items:flex-end}.cta::after{background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.75))}}
+
+/* pie */
+.foot{background:var(--dark);color:#F2EFEA;padding-block:clamp(56px,7vw,100px) 28px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) auto;gap:clamp(32px,5vw,80px);align-items:start}
+@media (max-width:900px){.fgrid{grid-template-columns:1fr}}
+.flinks{display:flex;flex-direction:column;gap:4px}
+.flinks a{font-size:clamp(26px,2.6vw,36px);font-weight:500;width:max-content}
+.flinks a:hover{color:var(--bordo)}
+.fbig{font-size:clamp(24px,2.4vw,34px);font-weight:500;line-height:1.2;color:var(--muted-d);margin:0 0 10px}
+.fmail{display:inline-block;font-size:clamp(24px,2.4vw,34px);font-weight:600;color:#fff;word-break:break-all;border-bottom:2px solid transparent}
+.fmail:hover{border-color:var(--bordo)}
+.fmeta{margin-top:34px;display:grid;gap:18px}
+.fmeta .lab{display:block;color:var(--muted-d);font-size:11px;margin-bottom:2px}
+.fmeta a{font-size:17px;font-weight:500}
+.fmeta a:hover{color:var(--bordo)}
+.copy{margin-top:14px;background:transparent;border:1px solid var(--line-d);color:#F2EFEA;border-radius:999px;min-height:40px;padding:0 16px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.copy:hover{border-color:var(--bordo);color:#fff;background:var(--bordo)}
+.pola-c{margin:0;background:#fff;padding:12px 12px 14px;width:clamp(200px,18vw,260px);transform:rotate(3deg);box-shadow:0 24px 50px rgba(0,0,0,.4);justify-self:end}
 .pola-c img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.pola-c figcaption{text-align:center;padding-top:10px;font-family:var(--hand);font-weight:700;font-size:26px;line-height:1.1;color:#1B1A18}
-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:28px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
-footer a:hover{color:var(--accent)}
+.pola-c figcaption{text-align:center;padding-top:10px;font-family:var(--hand);font-weight:700;font-size:24px;line-height:1.1;color:#1B1A18}
+@media (max-width:900px){.pola-c{justify-self:start}}
+.fbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:clamp(48px,6vw,90px);padding-top:20px;border-top:1px solid var(--line-d);color:var(--muted-d)}
 
 /* álbum */
-.lb{position:fixed;inset:0;z-index:60;background:rgba(6,6,7,.97);color:#EDE9E3;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-.lb[hidden]{display:none!important}
-.lb-top{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-block:16px}
-.lb-top b{font-weight:500;font-size:18px}
-.lb-top span{font-size:13px;color:#8D8880;font-variant-numeric:tabular-nums}
-.lb-x,.lb-nav{background:transparent;color:#EDE9E3;border:1px solid #333;border-radius:999px;min-width:44px;min-height:44px;font-size:18px;cursor:pointer;font-family:inherit}
-.lb-x:hover,.lb-nav:hover{border-color:var(--accent);color:var(--accent)}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(10,10,10,.98);color:#F2EFEA;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.lb-top{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-block:14px}
+.lb-top b{font-weight:800;font-size:clamp(18px,2vw,26px);text-transform:uppercase;line-height:1}
+.lb-top small{display:block;margin-top:4px}
+.lb-top span{font-size:13px;color:var(--muted-d);font-variant-numeric:tabular-nums;margin-left:auto}
+.lb-x,.lb-nav{background:transparent;color:#F2EFEA;border:1px solid #3a3a3a;border-radius:999px;min-width:44px;min-height:44px;font-size:18px;cursor:pointer}
+.lb-x:hover,.lb-nav:hover{border-color:#fff}
 .lb-stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:14px;padding-inline:max(12px,env(safe-area-inset-left,0px)) max(12px,env(safe-area-inset-right,0px))}
 .lb-stage img{max-width:min(100%,1500px);max-height:100%;object-fit:contain;min-width:0}
 .lb-thumbs{display:flex;gap:6px;overflow-x:auto;padding:12px max(16px,env(safe-area-inset-left,0px))}
-.lb-thumbs button{flex:0 0 auto;width:60px;height:60px;padding:0;border:2px solid transparent;background:#111;cursor:pointer;opacity:.55}
-.lb-thumbs button[aria-current="true"]{border-color:var(--accent);opacity:1}
+.lb-thumbs button{flex:0 0 auto;width:60px;height:60px;padding:0;border:2px solid transparent;background:#111;cursor:pointer;opacity:.5}
+.lb-thumbs button[aria-current="true"]{border-color:#fff;opacity:1}
 .lb-thumbs img{width:100%;height:100%;object-fit:cover}
 @media (max-width:620px){.lb-nav{display:none}}
 
-/* comparador (solo para elegir opción) */
-
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.work .ph img,.wrapc>img{transition:none}.cam .ring{animation:none}}
+/* cursor */
+.dot{position:fixed;left:0;top:0;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--bordo);pointer-events:none;z-index:70;opacity:0;transition:opacity .2s,width .2s,height .2s,margin .2s}
+.dot.big{width:54px;height:54px;margin:-27px 0 0 -27px;background:rgba(107,20,32,.85);display:grid;place-content:center}
+.dot.big::after{content:"VER";color:#fff;font-size:10px;font-weight:700;letter-spacing:.1em}
+@media (hover:none){.dot{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img{transition:none}.cam .ring{animation:none}}
 </style>
-
 </head>
 <body>
 <header class="top wrap" id="top">
-  <a class="brand" href="#inicio">Delfina Fariña <span>ph</span></a>
-  <nav aria-label="Secciones">
-    <a href="#trabajos" class="keep">Trabajos</a><a href="#archivo">Archivo</a><a href="#sobre">Sobre mí</a><a href="#contacto" class="keep">Contacto</a>
-  </nav>
+  <a class="logo" href="#inicio">Delfina Fariña</a>
+  <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
+<nav class="menu wrap" id="menu" aria-label="Secciones">
+  <a href="#trabajos">Trabajos</a><a href="#archivo">Archivo</a><a href="#sobre">Sobre mí</a><a href="#proceso">Cómo laburo</a><a href="#contacto">Contacto</a>
+  <span class="lab">Fotografía y redes de música · Buenos Aires</span>
+</nav>
 
 <main>
   <section class="hero" id="inicio">
     <img class="poster" id="poster" src="vid/hero_desk_poster.jpg" alt="">
-    <video id="reel" muted loop playsinline autoplay preload="metadata" aria-label="Reel de recitales de Delfina Fariña"></video>
-    <div class="hero-in wrap">
-      <div>
-        <span class="label">Fotografía y redes de música · Buenos Aires</span>
-        <h1>Lo que pasa cuando suben <span class="it">las luces.</span></h1>
-      </div>
-      <div class="hero-side">
-        <a class="ghost" href="#trabajos">Ver trabajos ↓</a>
-        <button class="ghost vbtn" id="vToggle" type="button" aria-label="Pausar video">❚❚</button>
-      </div>
+    <video id="reel" muted loop playsinline autoplay preload="metadata" aria-label="Reel de recitales fotografiados por Delfina Fariña"></video>
+    <div class="hero-row wrap lab">
+      <span>Fotografía de música</span><span>Recitales, eventos &amp; backstage</span><span>Based in Buenos Aires</span><span><a href="https://www.instagram.com/delfinaf.ph/" target="_blank" rel="noopener">@delfinaf.ph</a></span>
+    </div>
+    <div class="hero-foot wrap">
+      <button class="vbtn" id="vToggle" type="button" aria-label="Pausar video">❚❚</button>
+      <a class="lab" href="#trabajos">Deslizá para explorar ↓</a>
     </div>
   </section>
 
-  <section class="sec wrap" id="trabajos">
-    <div class="sec-head">
-      <h2>Trabajos <span class="it acc">seleccionados</span></h2>
-      <span class="label">11 coberturas · 2026</span>
-    </div>
-    <div class="grid" id="grid"></div>
+  <section id="trabajos">
+    <div class="band wrap"><h2 class="big">Trabajos<br>seleccionados</h2></div>
+    <div class="tiles" id="fav"></div>
   </section>
 
-  <section class="sec wrap" id="archivo" style="padding-top:0">
-    <div class="sec-head">
-      <h2>Archivo</h2>
-      <span class="label">Una selección de +60 coberturas</span>
-    </div>
-    <div class="arch" id="arch"></div>
+  <section id="archivo">
+    <div class="band wrap"><h2 class="big">Archivo</h2><span class="lab" id="archCount"></span></div>
+    <div class="tiles arch" id="arch"></div>
   </section>
 
-  <section class="sec wrap" id="sobre" style="padding-top:0">
+  <section class="sec wrap" id="sobre">
     <div class="about">
       <div class="stack" id="meGrid" aria-label="Fotos de Delfi trabajando"></div>
       <div>
-        <span class="label">Sobre mí</span>
+        <span class="lab">Sobre mí</span>
         <p class="statement">Me gustan los <span class="it">colores.</span> Sacar fotos en <span class="it">recitales,</span> la <span class="it">gente</span> ♥ y captar momentos que no se vuelven a repetir. Mi laburo es estar ahí cuando pasan.</p>
         <div class="bio">
           <p>Soy Delfi, diseñadora de Imagen y Sonido (UBA). Trabajo con fotografía, video y edición, con un enfoque creativo y pensado para redes: recitales, eventos y torneos deportivos, de punta a punta.</p>
           <p>Me gusta jugar con los colores y los contraluces. Mi mirada junta sensibilidad visual, organización y experiencia en distintas áreas del audiovisual. Para mí cada proyecto es una oportunidad para crear con intención, conectar con las personas y contar lo que cada artista o marca quiere transmitir.</p>
         </div>
-        <ul class="services">
-          <li>Fotografía de recitales</li><li>Eventos y lanzamientos</li><li>Backstage y contenido para redes</li><li>Video y edición en vivo</li>
-        </ul>
-        <div class="stats">
-          <div><b>+60</b><span>coberturas</span></div>
-          <div><b>+15</b><span>venues</span></div>
-          <div><b>9,8K</b><span>seguidores en Instagram</span></div>
-        </div>
+        <ul class="services"><li>Fotografía de recitales</li><li>Eventos y lanzamientos</li><li>Backstage y contenido para redes</li><li>Foto fija y video en vivo</li></ul>
+        <div class="stats"><div><b id="statCob">+60</b><span>coberturas</span></div><div><b id="statFotos">+900</b><span>fotos publicadas</span></div><div><b>9,8K</b><span>seguidores en Instagram</span></div></div>
       </div>
     </div>
   </section>
 
-  <section class="sec wrap" id="proceso" style="padding-top:0">
-    <div class="sec-head">
-      <h2>Cómo <span class="it acc">laburo</span></h2>
-      <span class="label">De la primera charla hasta el posteo</span>
-    </div>
-    <div class="steps" id="steps"></div>
+  <section class="dark" id="proceso">
+    <div class="band wrap"><h2 class="big">Cómo<br>laburo</h2><span class="lab">De la primera charla hasta el posteo</span></div>
+    <div class="steps wrap" id="steps"></div>
   </section>
 
-  <section class="sec wrap contact" id="contacto">
+  <section class="cta" id="hablemos">
+    <img src="ig/DelBSFVEbD8_00.jpg" alt="" loading="lazy">
+    <div class="in wrap">
+      <p>Fotos que se sienten como estar ahí. Contame tu próximo show.</p>
+      <a class="pillw" href="#contacto">Hablemos</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap" id="contacto">
+  <div class="fgrid">
+    <nav class="flinks" aria-label="Pie"><a href="#inicio">Inicio</a><a href="#trabajos">Trabajos</a><a href="#archivo">Archivo</a><a href="#sobre">Sobre mí</a><a href="#proceso">Cómo laburo</a></nav>
     <div>
-      <span class="label">Contacto</span>
-      <h2 style="margin-top:18px">Escri<span class="it">bime.</span></h2>
-      <p>Armamos la cobertura perfecta para lo que necesitás: recitales, eventos, lanzamientos y más.</p>
-      <a class="mail" id="mail" href="mailto:lndelfina9@gmail.com">lndelfina9@gmail.com</a>
-      <div class="crow">
-        <button class="pill" id="copyMail" type="button">Copiar mail</button>
-        <a class="pill" href="https://www.instagram.com/delfinaf.ph/" target="_blank" rel="noopener">Instagram @delfinaf.ph</a>
+      <p class="fbig">Abierta a recitales, eventos, lanzamientos y más.</p>
+      <a class="fmail" id="mail" href="mailto:lndelfina9@gmail.com">lndelfina9@gmail.com</a><br>
+      <button class="copy" id="copyMail" type="button">Copiar mail</button>
+      <div class="fmeta">
+        <div><span class="lab">Instagram</span><a href="https://www.instagram.com/delfinaf.ph/" target="_blank" rel="noopener">@delfinaf.ph</a></div>
+        <div><span class="lab">Correo</span><a href="mailto:lndelfina9@gmail.com">lndelfina9@gmail.com</a></div>
       </div>
     </div>
     <figure class="pola-c"><img src="img/m13c.jpg" alt="Delfi en un pasillo de backstage" loading="lazy"><figcaption>nos vemos en el próximo show</figcaption></figure>
-  </section>
-
-  <footer class="wrap">
-    <span>Delfina Fariña © 2026</span>
-    <span>Buenos Aires · <span id="clock">--:--</span></span>
-    <a href="https://www.instagram.com/delfinaf.ph/" target="_blank" rel="noopener">@delfinaf.ph</a>
-  </footer>
-</main>
-
-<div class="peek" id="peek" aria-hidden="true"></div>
+  </div>
+  <div class="fbar lab"><span>Delfina Fariña © 2026</span><span>Buenos Aires · <span id="clock">--:--</span></span></div>
+</footer>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
-  <div class="lb-top wrap"><b id="lbTitle"></b><span id="lbCount"></span><button class="lb-x" id="lbClose" type="button" aria-label="Cerrar álbum">✕</button></div>
+  <div class="lb-top wrap"><div><b id="lbTitle"></b><small class="lab" id="lbSub"></small></div><span id="lbCount"></span><button class="lb-x" id="lbClose" type="button" aria-label="Cerrar álbum">✕</button></div>
   <div class="lb-stage"><button class="lb-nav" id="lbPrev" type="button" aria-label="Foto anterior">←</button><img id="lbImg" alt=""><button class="lb-nav" id="lbNext" type="button" aria-label="Foto siguiente">→</button></div>
   <div class="lb-thumbs" id="lbThumbs"></div>
 </div>
-
+<div class="dot" id="dot" aria-hidden="true"></div>
 
 <script>
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var DATA={"fav":[{"k":"roxette","t":"Roxette","v":"Movistar Arena","d":"2026","imgs":["DXSpfyDkTfo_00","DXSpfyDkTfo_01","DXSpfyDkTfo_02","DXSpfyDkTfo_03","DXSpfyDkTfo_04","DXSpfyDkTfo_05","DXSpfyDkTfo_06","DXSpfyDkTfo_07","DXSpfyDkTfo_08","DXSpfyDkTfo_09","DXSpfyDkTfo_10","DXSpfyDkTfo_11","DXSpfyDkTfo_12","DXSpfyDkTfo_13","DXSpfyDkTfo_14","DXSpfyDkTfo_15","DXSpfyDkTfo_16","DXSpfyDkTfo_17","DXSpfyDkTfo_18","DXSpfyDkTfo_19"]},{"k":"tiago","t":"Tiago PZK","v":"Movistar Arena · Pop up con Teddy Swims","d":"2025","imgs":["DQsSaISkQRN_00","DQsSaISkQRN_01","DQsSaISkQRN_02","DQsSaISkQRN_03","DQsSaISkQRN_04","DQsSaISkQRN_05","DQsSaISkQRN_06","DQsSaISkQRN_07","DQsSaISkQRN_08","DQsSaISkQRN_09","DQsSaISkQRN_10","DQsSaISkQRN_11","DQsSaISkQRN_12","DQsSaISkQRN_13","DQsSaISkQRN_14","DQsSaISkQRN_15","DQsSaISkQRN_16","DQsSaISkQRN_17","DQsSaISkQRN_18","DQsSaISkQRN_19","DHtJLp0MpsG_00","DHtJLp0MpsG_01","DHtJLp0MpsG_02","DHtJLp0MpsG_03","DHtJLp0MpsG_04","DHtJLp0MpsG_05","DHtJLp0MpsG_06"]},{"k":"ozuna","t":"Ozuna","v":"Un Poco de Ruido","d":"2026","imgs":["DdCTu3ylLcz_00","DdCTu3ylLcz_01","DdCTu3ylLcz_02","DdCTu3ylLcz_03","DdCTu3ylLcz_04","DdCTu3ylLcz_05","DdCTu3ylLcz_06","DdCTu3ylLcz_07","DdCTu3ylLcz_08","DdCTu3ylLcz_09","DdCTu3ylLcz_10","DdCTu3ylLcz_11","DdCTu3ylLcz_12","DdCTu3ylLcz_13","DdCTu3ylLcz_14"]},{"k":"frontera","t":"Grupo Frontera con La T y la M","v":"Movistar Arena","d":"2026","imgs":["DelBSFVEbD8_00","DelBSFVEbD8_01","DelBSFVEbD8_02","DelBSFVEbD8_03","DelBSFVEbD8_04","DelBSFVEbD8_05","DelBSFVEbD8_06","DelBSFVEbD8_07","DelBSFVEbD8_08","DelBSFVEbD8_09","DelBSFVEbD8_10","DelBSFVEbD8_11","DelBSFVEbD8_12","DelBSFVEbD8_13","DelBSFVEbD8_14","DelBSFVEbD8_15","DelBSFVEbD8_16","DelBSFVEbD8_17","DelBSFVEbD8_18"]},{"k":"pdm","t":"Párense de Manos","v":"Estadio de Huracán","d":"2025–2026","imgs":["DSqB5VcESe0_00","DSqB5VcESe0_01","DSqB5VcESe0_02","DSqB5VcESe0_03","DSqB5VcESe0_04","DSqB5VcESe0_05","DSqB5VcESe0_06","DSqB5VcESe0_07","DSqB5VcESe0_08","DSqB5VcESe0_09","DSqB5VcESe0_10","DSqB5VcESe0_11","DSqB5VcESe0_12","DSqB5VcESe0_13","DSqB5VcESe0_14","DSqB5VcESe0_15","DSqB5VcESe0_16","DSqB5VcESe0_17","DSqB5VcESe0_18","DSkh4N-EbNe_00","DSkh4N-EbNe_01","DSkh4N-EbNe_02","DSkh4N-EbNe_03","DSkh4N-EbNe_04","DSkh4N-EbNe_05","DSkh4N-EbNe_06","DSkh4N-EbNe_07","DSkh4N-EbNe_08","DSkh4N-EbNe_09","DSkh4N-EbNe_10","DSkh4N-EbNe_11","DSkh4N-EbNe_12","DSkh4N-EbNe_13","DSkh4N-EbNe_14","DSkh4N-EbNe_15","DSkh4N-EbNe_16","DSkh4N-EbNe_17","DSkh4N-EbNe_18","DSkh4N-EbNe_19","DhJslvHCAyk_00","DhJslvHCAyk_01","DhJslvHCAyk_02","DhJslvHCAyk_03","DhJslvHCAyk_04","DhJslvHCAyk_05","DhJslvHCAyk_06","DhJslvHCAyk_07","DhJslvHCAyk_08","DhJslvHCAyk_09","DhJslvHCAyk_10","DhJslvHCAyk_11","DhJslvHCAyk_12","DhJslvHCAyk_13","DTAwVwFkSkp_00","DTAwVwFkSkp_01","DTAwVwFkSkp_02","DTAwVwFkSkp_03","DTAwVwFkSkp_04"]},{"k":"joaqui","t":"La Joaqui","v":"Festival Polenta","d":"2025","imgs":["DRpyTQ-ETbQ_00","DRpyTQ-ETbQ_01","DRpyTQ-ETbQ_02","DRpyTQ-ETbQ_03","DRpyTQ-ETbQ_04","DRpyTQ-ETbQ_05","DRpyTQ-ETbQ_06","DRpyTQ-ETbQ_07","DRpyTQ-ETbQ_08","DRpyTQ-ETbQ_09","DRpyTQ-ETbQ_10","DRpyTQ-ETbQ_11","DRpyTQ-ETbQ_12","DRpyTQ-ETbQ_13","DRpyTQ-ETbQ_14","DRpyTQ-ETbQ_15","DRpyTQ-ETbQ_16","DRpyTQ-ETbQ_17"]},{"k":"fito","t":"Fito Páez","v":"Movistar Arena","d":"2024","imgs":["DCVZrV6NZCw_00","DCVZrV6NZCw_01","DCVZrV6NZCw_02","DCVZrV6NZCw_03","DCVZrV6NZCw_04","DCVZrV6NZCw_05","DCVZrV6NZCw_06","DCVZrV6NZCw_07","DCVZrV6NZCw_08","DCVZrV6NZCw_09"]}],"arch":[{"k":"anuel","t":"Anuel AA","v":"Tecnópolis","d":"2026","imgs":["Dgv0WNNiKtn_00","Dgv0WNNiKtn_01","Dgv0WNNiKtn_02","Dgv0WNNiKtn_03","Dgv0WNNiKtn_04","Dgv0WNNiKtn_05","Dgv0WNNiKtn_06","Dgv0WNNiKtn_07","Dgv0WNNiKtn_08","Dgv0WNNiKtn_09","Dgv0WNNiKtn_10","Dgv0WNNiKtn_11","Dgv0WNNiKtn_12","Dgv0WNNiKtn_13","Dgv0WNNiKtn_14","Dgv0WNNiKtn_15","Dgv0WNNiKtn_16","Dgv0WNNiKtn_17","Dgv0WNNiKtn_18","DglNNqlE2Gh_00","DglNNqlE2Gh_01","DglNNqlE2Gh_02","DglNNqlE2Gh_03","DglNNqlE2Gh_04","DglNNqlE2Gh_05","DglNNqlE2Gh_06","DglNNqlE2Gh_07","DglNNqlE2Gh_08","DglNNqlE2Gh_09","DglNNqlE2Gh_10","DglNNqlE2Gh_11","DglNNqlE2Gh_12","DglNNqlE2Gh_13","DglNNqlE2Gh_14","DglNNqlE2Gh_15","DglNNqlE2Gh_16","DglNNqlE2Gh_17","DglNNqlE2Gh_18"]},{"k":"strokes","t":"The Strokes","v":"Primavera Sound","d":"2026","imgs":["DgYmDe8EZjP_00","DgYmDe8EZjP_01","DgYmDe8EZjP_02","DgYmDe8EZjP_03","DgYmDe8EZjP_04","DgYmDe8EZjP_05","DgYmDe8EZjP_06","DgYmDe8EZjP_07","DgYmDe8EZjP_08","DgYmDe8EZjP_09"]},{"k":"becerra","t":"María Becerra","v":"Movistar Arena · Dot Baires","d":"2023–2026","imgs":["Df3EjPECB2S_00","Df3EjPECB2S_01","Df3EjPECB2S_02","Df3EjPECB2S_03","Df3EjPECB2S_04","Df3EjPECB2S_05","Df3EjPECB2S_06","Df3EjPECB2S_07","Df3EjPECB2S_08","Df3EjPECB2S_09","Df3EjPECB2S_10","Df3EjPECB2S_11","Df3EjPECB2S_12","Df3EjPECB2S_13","Df3EjPECB2S_14","Df3EjPECB2S_15","Df3EjPECB2S_16","Df3EjPECB2S_17","Df3EjPECB2S_18","Df3EjPECB2S_19","CuDKMGBLTLp_00","CuDKMGBLTLp_01","CuDKMGBLTLp_02"]},{"k":"idolo","t":"Premios Ídolo","v":"Usina del Arte","d":"2026","imgs":["DfQy-oYkaYt_00","DfQy-oYkaYt_01","DfQy-oYkaYt_02","DfQy-oYkaYt_03","DfQy-oYkaYt_04","DfQy-oYkaYt_05","DfQy-oYkaYt_06","DfQy-oYkaYt_07","DfQy-oYkaYt_08","DfQy-oYkaYt_09","DfQy-oYkaYt_10","DfQy-oYkaYt_11","DfQy-oYkaYt_12","DfQy-oYkaYt_13","DfQy-oYkaYt_14","DfQy-oYkaYt_15","DfQy-oYkaYt_16","DfQy-oYkaYt_17"]},{"k":"cazzu","t":"Cazzu","v":"Harlem Festival · Movistar Arena","d":"2025–2026","imgs":["DeaARtMEWfX_00","DeaARtMEWfX_01","DeaARtMEWfX_02","DeaARtMEWfX_03","DeaARtMEWfX_04","DeaARtMEWfX_05","DeaARtMEWfX_06","DeaARtMEWfX_07","DeaARtMEWfX_08","DQnRxfoDEZ3_00","DQnRxfoDEZ3_01","DQnRxfoDEZ3_02","DQnRxfoDEZ3_03","DQnRxfoDEZ3_04","DQnRxfoDEZ3_05","DQnRxfoDEZ3_06","DQnRxfoDEZ3_07","DQnRxfoDEZ3_08","DQnRxfoDEZ3_09","DQnRxfoDEZ3_10","DQnRxfoDEZ3_11","DQnRxfoDEZ3_12","DQnRxfoDEZ3_13","DQnRxfoDEZ3_14","DQnRxfoDEZ3_15"]},{"k":"vicoc","t":"Vico C","v":"Teatro Gran Rex","d":"2026","imgs":["DdhvIjLkRk__00","DdhvIjLkRk__01","DdhvIjLkRk__02","DdhvIjLkRk__03","DdhvIjLkRk__04","DdhvIjLkRk__05","DdhvIjLkRk__06","DdhvIjLkRk__07","DdhvIjLkRk__08","DdhvIjLkRk__09","DdhvIjLkRk__10","DdhvIjLkRk__11","DdhvIjLkRk__12"]},{"k":"streamers","t":"Argentina Streamers","v":"Presente Producciones","d":"2026","imgs":["Dc_YZ9HEapW_00","Dc_YZ9HEapW_01","Dc_YZ9HEapW_02","Dc_YZ9HEapW_03","Dc_YZ9HEapW_04","Dc_YZ9HEapW_05","Dc_YZ9HEapW_06","Dc_YZ9HEapW_07","Dc_YZ9HEapW_08","Dc_YZ9HEapW_09","Dc_YZ9HEapW_10","Dc_YZ9HEapW_11","Dc_YZ9HEapW_12","Dc_YZ9HEapW_13","Dc_YZ9HEapW_14","Dc_YZ9HEapW_15","Dc_YZ9HEapW_16","Dc_YZ9HEapW_17","Dc_YZ9HEapW_18","Dc_YZ9HEapW_19"]},{"k":"arcangel","t":"Arcángel","v":"Movistar Arena","d":"2026","imgs":["DcuIBg4kQq__00","DcuIBg4kQq__01","DcuIBg4kQq__02","DcuIBg4kQq__03","DcuIBg4kQq__04","DcuIBg4kQq__05","DcuIBg4kQq__06","DcuIBg4kQq__07","DcuIBg4kQq__08","DcuIBg4kQq__09","DcuIBg4kQq__10","DcuIBg4kQq__11","DcuIBg4kQq__12","DcuIBg4kQq__13","DcuIBg4kQq__14","DcuIBg4kQq__15","DcuIBg4kQq__16","DcuIBg4kQq__17","DcuIBg4kQq__18","DcuIBg4kQq__19"]},{"k":"rawayana","t":"Rawayana","v":"Movistar Arena · Estadio Obras","d":"2024–2026","imgs":["DcW4na-lIrk_00","DcW4na-lIrk_01","DcW4na-lIrk_02","DcW4na-lIrk_03","DcW4na-lIrk_04","DcW4na-lIrk_05","DcW4na-lIrk_06","DcW4na-lIrk_07","DcW4na-lIrk_08","DcW4na-lIrk_09","DcW4na-lIrk_10","DcW4na-lIrk_11","DcW4na-lIrk_12","DcW4na-lIrk_13","DcW4na-lIrk_14","DcW4na-lIrk_15","DcW4na-lIrk_16","DcW4na-lIrk_17","C8uMMw1MfWk_00","C8uMMw1MfWk_01","C8uMMw1MfWk_02","C8uMMw1MfWk_03","C8uMMw1MfWk_04","C8uMMw1MfWk_05","C8uMMw1MfWk_06","C8uMMw1MfWk_07","C8uMMw1MfWk_08","C8uMMw1MfWk_09"]},{"k":"ysya","t":"YSY A","v":"C Art Media","d":"2026","imgs":["DcR__AFEd91_00","DcR__AFEd91_01","DcR__AFEd91_02","DcR__AFEd91_03","DcR__AFEd91_04","DcR__AFEd91_05","DcR__AFEd91_06","DcR__AFEd91_07","DcR__AFEd91_08","DcR__AFEd91_09","DcR__AFEd91_10","DcR__AFEd91_11","DcR__AFEd91_12","DcR__AFEd91_13","DcR__AFEd91_14","DcR__AFEd91_15"]},{"k":"manuelle","t":"Victor Manuelle","v":"Teatro Gran Rex","d":"2026","imgs":["Db4j5jGDN2X_00","Db4j5jGDN2X_01","Db4j5jGDN2X_02","Db4j5jGDN2X_03","Db4j5jGDN2X_04","Db4j5jGDN2X_05","Db4j5jGDN2X_06","Db4j5jGDN2X_07"]},{"k":"harry","t":"Harry Styles","v":"Estadio do Morumbi","d":"2026","imgs":["DbL7wR5kRyi_00","DbL7wR5kRyi_01","DbL7wR5kRyi_02","DbL7wR5kRyi_03","DbL7wR5kRyi_04","DbL7wR5kRyi_05","DbL7wR5kRyi_06"]},{"k":"lenny","t":"Lenny Tavárez y Justin Quiles","v":"Tecnópolis","d":"2026","imgs":["DZGcXeMkTLq_00","DZGcXeMkTLq_01","DZGcXeMkTLq_02","DZGcXeMkTLq_03","DZGcXeMkTLq_04","DZGcXeMkTLq_05","DZGcXeMkTLq_06","DZGcXeMkTLq_07","DZGcXeMkTLq_08","DZGcXeMkTLq_09","DZGcXeMkTLq_10","DZGcXeMkTLq_11","DZGcXeMkTLq_12","DZGcXeMkTLq_13","DZGcXeMkTLq_14","DZGcXeMkTLq_15","DZGcXeMkTLq_16","DZGcXeMkTLq_17"]},{"k":"tym","t":"La T y la M","v":"Movistar Arena · Backstage","d":"2025–2026","imgs":["DSlms9gjGOU_00","DSlms9gjGOU_01","DSlms9gjGOU_02","DSlms9gjGOU_03","DSlms9gjGOU_04","DSlms9gjGOU_05","DSlms9gjGOU_06","DSlms9gjGOU_07","DSlms9gjGOU_08","DSlms9gjGOU_09","DSlms9gjGOU_10","DSlms9gjGOU_11","DSlms9gjGOU_12","DSlms9gjGOU_13","DSlms9gjGOU_14","DSlms9gjGOU_15","DSlms9gjGOU_16","DSlms9gjGOU_17","DSlms9gjGOU_18","DSlms9gjGOU_19","DYsoZaqkQjH_00","DYsoZaqkQjH_01","DYsoZaqkQjH_02","DYsoZaqkQjH_03","DYsoZaqkQjH_04","DYsoZaqkQjH_05","DYsoZaqkQjH_06","DTeli85jPrz_00","DTeli85jPrz_01","DTeli85jPrz_02","DTeli85jPrz_03","DTeli85jPrz_04","DTeli85jPrz_05","DTeli85jPrz_06","DTeli85jPrz_07","DTemAKRjOa5_00"]},{"k":"garrix","t":"Martin Garrix","v":"Movistar Arena","d":"2026","imgs":["DYqOF9XEWcF_00","DYqOF9XEWcF_01","DYqOF9XEWcF_02","DYqOF9XEWcF_03","DYqOF9XEWcF_04","DYqOF9XEWcF_05","DYqOF9XEWcF_06","DYqOF9XEWcF_07","DYqOF9XEWcF_08","DYqOF9XEWcF_09","DYqOF9XEWcF_10","DYqOF9XEWcF_11","DYqOF9XEWcF_12"]},{"k":"yandel","t":"Yandel Sinfónico","v":"Movistar Arena","d":"2026","imgs":["DUwOGZgkZuu_00","DUwOGZgkZuu_01","DUwOGZgkZuu_02","DUwOGZgkZuu_03","DUwOGZgkZuu_04","DUwOGZgkZuu_05","DUwOGZgkZuu_06","DUwOGZgkZuu_07","DUwOGZgkZuu_08","DUwOGZgkZuu_09","DUwOGZgkZuu_10","DUwOGZgkZuu_11","DUwOGZgkZuu_12","DUwOGZgkZuu_13","DUwOGZgkZuu_14"]},{"k":"caa","t":"Creative Audiovisual Awards","v":"Palacio Reconquista","d":"2026","imgs":["DVpU4l3DA9z_00","DVpU4l3DA9z_01","DVpU4l3DA9z_02","DVpU4l3DA9z_03","DVpU4l3DA9z_04","DVpU4l3DA9z_05","DVpU4l3DA9z_06","DVpU4l3DA9z_07","DVpU4l3DA9z_08","DVpU4l3DA9z_09","DVpU4l3DA9z_10","DVpU4l3DA9z_11","DVpU4l3DA9z_12","DVpU4l3DA9z_13","DVpU4l3DA9z_14","DVpU4l3DA9z_15","DVpU4l3DA9z_16","DVpU4l3DA9z_17","DVpU4l3DA9z_18","DVpU4l3DA9z_19","DVuK0t0kUae_00","DVuK0t0kUae_01","DVuK0t0kUae_02","DVuK0t0kUae_03","DVuK0t0kUae_04","DVuK0t0kUae_05","DVuK0t0kUae_06","DVuK0t0kUae_07","DVuK0t0kUae_08","DVuK0t0kUae_09","DVuK0t0kUae_10","DVuK0t0kUae_11","DVuK0t0kUae_12","DVuK0t0kUae_13","DVuK0t0kUae_14","DVuK0t0kUae_15","DVuK0t0kUae_16","DVuK0t0kUae_17","DVuK0t0kUae_18"]},{"k":"ciro","t":"Ciro y los Persas","v":"Movistar Arena","d":"2025","imgs":["DSRJ0LjjI46_00","DSRJ0LjjI46_01","DSRJ0LjjI46_02","DSRJ0LjjI46_03","DSRJ0LjjI46_04","DSRJ0LjjI46_05","DSRJ0LjjI46_06","DSRJ0LjjI46_07","DSRJ0LjjI46_08","DSRJ0LjjI46_09","DSRJ0LjjI46_10","DSRJ0LjjI46_11","DSRJ0LjjI46_12","DSRJ0LjjI46_13","DSRJ0LjjI46_14","DSRJ0LjjI46_15","DSRJ0LjjI46_16","DSRJ0LjjI46_17","DSRJ0LjjI46_18","DSRJ0LjjI46_19"]},{"k":"jack","t":"Jack & Jack","v":"Uniclub","d":"2025","imgs":["DSI_ZifkSzh_00","DSI_ZifkSzh_01","DSI_ZifkSzh_02","DSI_ZifkSzh_03","DSI_ZifkSzh_04","DSI_ZifkSzh_05","DSI_ZifkSzh_06","DSI_ZifkSzh_07","DSI_ZifkSzh_08","DSI_ZifkSzh_09","DSI_ZifkSzh_10","DSI_ZifkSzh_11"]},{"k":"louta","t":"Louta","v":"Festival Polenta","d":"2025","imgs":["DRu8hO-Efl7_00","DRu8hO-Efl7_01","DRu8hO-Efl7_02","DRu8hO-Efl7_03","DRu8hO-Efl7_04","DRu8hO-Efl7_05","DRu8hO-Efl7_06","DRu8hO-Efl7_07","DRu8hO-Efl7_08","DRu8hO-Efl7_09","DRu8hO-Efl7_10"]},{"k":"rozas","t":"Juana Rozas","v":"Festival Polenta","d":"2025","imgs":["DRs0nDXDNbd_00","DRs0nDXDNbd_01","DRs0nDXDNbd_02","DRs0nDXDNbd_03","DRs0nDXDNbd_04","DRs0nDXDNbd_05","DRs0nDXDNbd_06","DRs0nDXDNbd_07"]},{"k":"billy","t":"Billy Idol","v":"Movistar Arena","d":"2025","imgs":["DRPVgY7kUyV_00","DRPVgY7kUyV_01","DRPVgY7kUyV_02","DRPVgY7kUyV_03","DRPVgY7kUyV_04","DRPVgY7kUyV_05","DRPVgY7kUyV_06","DRPVgY7kUyV_07","DRPVgY7kUyV_08","DRPVgY7kUyV_09","DRPVgY7kUyV_10","DRPVgY7kUyV_11","DRPVgY7kUyV_12"]},{"k":"duki","t":"Duki","v":"Movistar Arena","d":"2025","imgs":["DQxLo2tkfLZ_00","DQxLo2tkfLZ_01","DQxLo2tkfLZ_02","DQxLo2tkfLZ_03","DQxLo2tkfLZ_04","DQxLo2tkfLZ_05","DQxLo2tkfLZ_06","DQxLo2tkfLZ_07","DQxLo2tkfLZ_08","DQxLo2tkfLZ_09","DQxLo2tkfLZ_10","DQxLo2tkfLZ_11","DQxLo2tkfLZ_12","DQxLo2tkfLZ_13","DQxLo2tkfLZ_14","DQxLo2tkfLZ_15","DQxLo2tkfLZ_16","DQxLo2tkfLZ_17","DQxLo2tkfLZ_18","DQxLo2tkfLZ_19"]},{"k":"bizarrap","t":"Bizarrap x Adidas","v":"Lanzamiento Forum 2000","d":"2025","imgs":["DQf_CEAjPI6_00","DQf_CEAjPI6_01","DQf_CEAjPI6_02","DQf_CEAjPI6_03","DQf_CEAjPI6_04","DQf_CEAjPI6_05","DQf_CEAjPI6_06","DQf_CEAjPI6_07","DQf_CEAjPI6_08","DQf_CEAjPI6_09","DQf_CEAjPI6_10","DQf_CEAjPI6_11","DQf_CEAjPI6_12"]},{"k":"motorizado","t":"Santiago Motorizado","v":"Teatro Gran Rex","d":"2025","imgs":["DOUmKlkDH1h_00","DOUmKlkDH1h_01","DOUmKlkDH1h_02","DOUmKlkDH1h_03","DOUmKlkDH1h_04","DOUmKlkDH1h_05","DOUmKlkDH1h_06","DOUmKlkDH1h_07","DOUmKlkDH1h_08","DOUmKlkDH1h_09","DOUmKlkDH1h_10","DOUmKlkDH1h_11","DOUmKlkDH1h_12","DOUmKlkDH1h_13","DOUmKlkDH1h_14","DOUmKlkDH1h_15"]},{"k":"bandalos","t":"Bandalos Chinos","v":"Movistar Arena","d":"2025","imgs":["DNZlu7Isx4Y_00","DNZlu7Isx4Y_01","DNZlu7Isx4Y_02","DNZlu7Isx4Y_03","DNZlu7Isx4Y_04","DNZlu7Isx4Y_05","DNZlu7Isx4Y_06","DNZlu7Isx4Y_07","DNZlu7Isx4Y_08","DNZlu7Isx4Y_09","DNZlu7Isx4Y_10","DNZlu7Isx4Y_11","DNZlu7Isx4Y_12","DNZlu7Isx4Y_13","DNZlu7Isx4Y_14","DNZlu7Isx4Y_15","DNZlu7Isx4Y_16"]},{"k":"kuelgue","t":"El Kuelgue","v":"Movistar Arena","d":"2025","imgs":["DNYmUqlxwVs_00","DNYmUqlxwVs_01","DNYmUqlxwVs_02","DNYmUqlxwVs_03","DNYmUqlxwVs_04","DNYmUqlxwVs_05","DNYmUqlxwVs_06","DNYmUqlxwVs_07","DNYmUqlxwVs_08","DNYmUqlxwVs_09","DNYmUqlxwVs_10","DNYmUqlxwVs_11","DNYmUqlxwVs_12","DNYmUqlxwVs_13","DNYmUqlxwVs_14","DNYmUqlxwVs_15","DNYmUqlxwVs_16","DNYmUqlxwVs_17","DNYmUqlxwVs_18"]},{"k":"virus","t":"Virus","v":"Niceto Club","d":"2025","imgs":["DMljiRGRKnb_00","DMljiRGRKnb_01","DMljiRGRKnb_02","DMljiRGRKnb_03","DMljiRGRKnb_04","DMljiRGRKnb_05","DMljiRGRKnb_06","DMljiRGRKnb_07","DMljiRGRKnb_08","DMljiRGRKnb_09","DMljiRGRKnb_10","DMljiRGRKnb_11","DMljiRGRKnb_12","DMljiRGRKnb_13","DMljiRGRKnb_14","DMljiRGRKnb_15","DMljiRGRKnb_16","DMljiRGRKnb_17","DMljiRGRKnb_18","DMljiRGRKnb_19"]},{"k":"luzu","t":"Luzu TV","v":"Patria y Familia · Antes que Nadie · FM Luzu","d":"2025–2026","imgs":["DZBb0PSjBK1_00","DZBb0PSjBK1_01","DZBb0PSjBK1_02","DZBb0PSjBK1_03","DZBb0PSjBK1_04","DZBb0PSjBK1_05","DZBb0PSjBK1_06","DZBb0PSjBK1_07","DZBb0PSjBK1_08","DZBb0PSjBK1_09","DZBb0PSjBK1_10","DZBb0PSjBK1_11","DZBb0PSjBK1_12","DZBb0PSjBK1_13","DZBb0PSjBK1_14","DZBb0PSjBK1_15","DZBb0PSjBK1_16","DZBb0PSjBK1_17","DZBb0PSjBK1_18","DZBb0PSjBK1_19","DJxl0K_s0kt_00","DJxl0K_s0kt_01","DJxl0K_s0kt_02","DJxl0K_s0kt_03","DJxl0K_s0kt_04","DJxl0K_s0kt_05","DJxl0K_s0kt_06","DJxl0K_s0kt_07","DJxl0K_s0kt_08","DJxl0K_s0kt_09","DJu7Q3cMjRd_00","DJu7Q3cMjRd_01","DJu7Q3cMjRd_02","DJu7Q3cMjRd_03","DJu7Q3cMjRd_04","DJu7Q3cMjRd_05","DJu7Q3cMjRd_06","DJu7Q3cMjRd_07","DJu7Q3cMjRd_08","DJu7Q3cMjRd_09","DI94-SQRRCe_00","DI94-SQRRCe_01","DI94-SQRRCe_02","DI94-SQRRCe_03","DI94-SQRRCe_04","DI94-SQRRCe_05","DI94-SQRRCe_06","DI94-SQRRCe_07","DI94-SQRRCe_08","DI6f6V1NfIT_00","DI6f6V1NfIT_01","DI6f6V1NfIT_02","DI6f6V1NfIT_03","DI6f6V1NfIT_04","DI6f6V1NfIT_05","DI6f6V1NfIT_06","DI6f6V1NfIT_07","DI6f6V1NfIT_08","DI6f6V1NfIT_09","DMbaJ_6sUIN_00","DMbaJ_6sUIN_01","DMbaJ_6sUIN_02","DMbaJ_6sUIN_03","DMbaJ_6sUIN_04","DMbaJ_6sUIN_05","DMbaJ_6sUIN_06","DMbaJ_6sUIN_07","DMbaJ_6sUIN_08","DMbaJ_6sUIN_09","DMbaJ_6sUIN_10","DMbaJ_6sUIN_11","DMbaJ_6sUIN_12","DMn2mRPR_LQ_00","DMn2mRPR_LQ_01","DMn2mRPR_LQ_02","DMn2mRPR_LQ_03","DMn2mRPR_LQ_04","DMn2mRPR_LQ_05","DMn2mRPR_LQ_06","DMn2mRPR_LQ_07"]},{"k":"premier","t":"Ponela Premier","v":"Foto fija y backstage","d":"2024–2026","imgs":["DXsvxWTjIsJ_00","DXsvxWTjIsJ_01","DXsvxWTjIsJ_02","DXsvxWTjIsJ_03","DXsvxWTjIsJ_04","DXsvxWTjIsJ_05","DXsvxWTjIsJ_06","DXsvxWTjIsJ_07","DXsvxWTjIsJ_08","DXsvxWTjIsJ_09","DXsvxWTjIsJ_10","DXsvxWTjIsJ_11","DXsvxWTjIsJ_12","DXsvxWTjIsJ_13","DXsvxWTjIsJ_14","DXsvxWTjIsJ_15","DXsvxWTjIsJ_16","DXsvxWTjIsJ_17","DXsvxWTjIsJ_18","DJ-KHgwxEPk_00","DJ-KHgwxEPk_01","DJ-KHgwxEPk_02","DJ-KHgwxEPk_03","DJ-KHgwxEPk_04","DJ-KHgwxEPk_05","DGmLGCJsuk__00","DGmLGCJsuk__01","DGmLGCJsuk__02","DGmLGCJsuk__03","DGmLGCJsuk__04","DGmLGCJsuk__05","DGmLGCJsuk__06","DGmLGCJsuk__07","DGmLGCJsuk__08","DGmLGCJsuk__09","DCFzKWUyuaL_00","DCFzKWUyuaL_01","DCFzKWUyuaL_02","DCFzKWUyuaL_03","DCFzKWUyuaL_04","DCFzKWUyuaL_05","DCFzKWUyuaL_06","DCFzKWUyuaL_07","DCFzKWUyuaL_08","DCFzKWUyuaL_09","DCX1hVatBUk_00","DCX1hVatBUk_01","DCX1hVatBUk_02","DCX1hVatBUk_03","DCX1hVatBUk_04"]},{"k":"potrero","t":"Copa Potrero","v":"Liga Núñez","d":"2024–2025","imgs":["DRSYmKMkQBK_00","DRSYmKMkQBK_01","DRSYmKMkQBK_02","DRSYmKMkQBK_03","DRSYmKMkQBK_04","DRSYmKMkQBK_05","DRSYmKMkQBK_06","DRSYmKMkQBK_07","DRSYmKMkQBK_08","DRSYmKMkQBK_09","DRSYmKMkQBK_10","DRSYmKMkQBK_11","DRSYmKMkQBK_12","DRSYmKMkQBK_13","DRSYmKMkQBK_14","DRSYmKMkQBK_15","DRSYmKMkQBK_16","DRSYmKMkQBK_17","DRSYmKMkQBK_18","DRSYmKMkQBK_19","DRNjp-xEUli_00","DRNjp-xEUli_01","DRNjp-xEUli_02","DRNjp-xEUli_03","DRNjp-xEUli_04","DRNjp-xEUli_05","DRNjp-xEUli_06","DRNjp-xEUli_07","DRNjp-xEUli_08","DRNjp-xEUli_09","DRNjp-xEUli_10","DRNjp-xEUli_11","DRNjp-xEUli_12","DRNjp-xEUli_13","DRNjp-xEUli_14","DRNjp-xEUli_15","DREIE41jB07_00","DREIE41jB07_01","DREIE41jB07_02","DREIE41jB07_03","DREIE41jB07_04","DREIE41jB07_05","DREIE41jB07_06","DREIE41jB07_07","DREIE41jB07_08","DREIE41jB07_09","DCpiORSSgkv_00","DCpiORSSgkv_01","DCpiORSSgkv_02","DCpiORSSgkv_03","DCpiORSSgkv_04","DCpiORSSgkv_05","DCpiORSSgkv_06","DCpiORSSgkv_07","DCpiORSSgkv_08","DCpiORSSgkv_09"]},{"k":"neo","t":"Neo Pistea","v":"Estadio Obras","d":"2025","imgs":["DJM90k5ReLb_00","DJM90k5ReLb_01","DJM90k5ReLb_02","DJM90k5ReLb_03","DJM90k5ReLb_04","DJM90k5ReLb_05","DJM90k5ReLb_06","DJM90k5ReLb_07","DJM90k5ReLb_08","DJM90k5ReLb_09"]},{"k":"cadillacs","t":"Los Fabulosos Cadillacs","v":"Artlab","d":"2025","imgs":["DJCCSNZRb7V_00","DJCCSNZRb7V_01","DJCCSNZRb7V_02","DJCCSNZRb7V_03","DJCCSNZRb7V_04","DJCCSNZRb7V_05","DJCCSNZRb7V_06","DJCCSNZRb7V_07","DJCCSNZRb7V_08","DJCCSNZRb7V_09"]},{"k":"rayos","t":"Rayos Láser","v":"La Trastienda","d":"2025","imgs":["DIglpnuAZEl_00","DIglpnuAZEl_01","DIglpnuAZEl_02","DIglpnuAZEl_03","DIglpnuAZEl_04","DIglpnuAZEl_05","DIglpnuAZEl_06","DIglpnuAZEl_07","DIglpnuAZEl_08","DIglpnuAZEl_09"]},{"k":"marki","t":"Marki","v":"La Tangente","d":"2024","imgs":["C_zAZf3Ppv5_00","C_zAZf3Ppv5_01","C_zAZf3Ppv5_02","C_zAZf3Ppv5_03","C_zAZf3Ppv5_04","C_zAZf3Ppv5_05","C_zAZf3Ppv5_06","C_zAZf3Ppv5_07","C_zAZf3Ppv5_08","C_zAZf3Ppv5_09","C_3cxHDvBwK_00","C_3cxHDvBwK_01","C_3cxHDvBwK_02","C_3cxHDvBwK_03","DEGX1_9RET6_00","DEGX1_9RET6_01","DEGX1_9RET6_02","DEGX1_9RET6_03","DEGX1_9RET6_04","DEGX1_9RET6_05","DEGX1_9RET6_06","DEGX1_9RET6_07"]},{"k":"psb","t":"Pet Shop Boys","v":"Primavera Sound","d":"2023–2025","imgs":["C0PJwuIrpcJ_00","C0PJwuIrpcJ_01","DIy4YZfMR9__00","DIy4YZfMR9__01","DIy4YZfMR9__02","DIy4YZfMR9__03","DIy4YZfMR9__04","DIy4YZfMR9__05"]},{"k":"lara","t":"Lara91k","v":"Primavera Sound","d":"2023","imgs":["C0KLUrJpCSY_00","C0KLUrJpCSY_01","C0KLUrJpCSY_02","C0KLUrJpCSY_03","C0KLUrJpCSY_04"]},{"k":"milky","t":"Milky Chance","v":"Complejo Art Media","d":"2024","imgs":["C7UW6rhuN95_00","C7UW6rhuN95_01","C7UW6rhuN95_02","C7UW6rhuN95_03","C7UW6rhuN95_04","C7UW6rhuN95_05","C7UW6rhuN95_06","C7UW6rhuN95_07","C7UW6rhuN95_08"]},{"k":"louis","t":"Louis Tomlinson","v":"Estadio Vélez","d":"2024","imgs":["C7Nd0I5tchv_00","C7Nd0I5tchv_01","C7Nd0I5tchv_02","C7Nd0I5tchv_03","C7Nd0I5tchv_04","C7Nd0I5tchv_05"]},{"k":"miloj","t":"Milo J","v":"Para el feed","d":"2024","imgs":["C460jyAtGIZ_00","C460jyAtGIZ_01"]},{"k":"tizi","t":"Si te vas · Tizi Shi","v":"Foto fija y backstage","d":"2024","imgs":["C-_TX5IyTCb_00","C-_TX5IyTCb_01","C-_TX5IyTCb_02","C-_TX5IyTCb_03","C-_TX5IyTCb_04","C-_TX5IyTCb_05","C-_TX5IyTCb_06","C-_TX5IyTCb_07","C-_TX5IyTCb_08","C-_TX5IyTCb_09"]},{"k":"trip","t":"Trip · Lalo Ebratt","v":"Foto fija","d":"2023","imgs":["CwqE4sZJoqP_00","CwqE4sZJoqP_01","CwqE4sZJoqP_02","CwqE4sZJoqP_03","CwqE4sZJoqP_04","CwqE4sZJoqP_05"]},{"k":"itaka","t":"Itaka","v":"Backstage de videoclip","d":"2023","imgs":["CovWeuTLZYc_00"]}]};
+function full(id){return 'ig/'+id+'.jpg'}
+function th(id){return 'ig/t/'+id+'.jpg'}
 
 // video
 var reel=document.getElementById('reel'),poster=document.getElementById('poster'),vt=document.getElementById('vToggle');
 var mob=matchMedia('(max-width:720px) and (orientation:portrait)').matches;
-poster.src=mob?'vid/hero_mob_poster.jpg':'vid/hero_desk_poster.jpg';
-reel.poster=poster.src;
+poster.src=mob?'vid/hero_mob_poster.jpg':'vid/hero_desk_poster.jpg';reel.poster=poster.src;
 reel.src=mob?'vid/hero_mob.mp4':'vid/hero_desk.mp4';
-if(reduce){reel.removeAttribute('autoplay');reel.pause();vt.textContent='▶';vt.setAttribute('aria-label','Reproducir video')}
-else{var pr=reel.play();if(pr&&pr.catch)pr.catch(function(){})}
+if(reduce){reel.removeAttribute('autoplay');reel.pause();vt.textContent='▶'}else{var pr=reel.play();if(pr&&pr.catch)pr.catch(function(){})}
 vt.addEventListener('click',function(){if(reel.paused){reel.play();vt.textContent='❚❚';vt.setAttribute('aria-label','Pausar video')}else{reel.pause();vt.textContent='▶';vt.setAttribute('aria-label','Reproducir video')}});
 
-// header sólido después del video
-var topBar=document.getElementById('top'),hero=document.getElementById('inicio');
-new IntersectionObserver(function(e){topBar.classList.toggle('solid',!e[0].isIntersecting)},{rootMargin:'-70px 0px 0px 0px'}).observe(hero);
+// header y menú
+var topBar=document.getElementById('top'),hero=document.getElementById('inicio'),burger=document.getElementById('burger');
+new IntersectionObserver(function(e){topBar.classList.toggle('solid',!e[0].isIntersecting)},{rootMargin:'-64px 0px 0px 0px'}).observe(hero);
+function setMenu(o){document.body.classList.toggle('menu-open',o);burger.setAttribute('aria-expanded',o?'true':'false');burger.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')}
+burger.addEventListener('click',function(){setMenu(!document.body.classList.contains('menu-open'))});
+document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
 
-// trabajos seleccionados
-function seq(p,a,b){var r=[];for(var i=a;i<=b;i++)r.push(p+String(i).padStart(2,'0')+'.jpg');return r}
-var WORK=[
-  {k:'tym',t:'La T y La M + Grupo Frontera',v:'Movistar Arena',d:'Oct 2026',cover:'img/f_tym_full.jpg',span:7,ar:'4/5',pos:'50% 40%',imgs:['img/tym_cover.jpg'].concat(seq('img/tym',0,17))},
-  {k:'cazzu',t:'Cazzu',v:'Harlem Festival',d:'Oct 2026',cover:'img/ig_cazzu_harlem.jpg',span:5,ar:'4/5',drop:'clamp(0px,9vw,140px)',imgs:['img/ig_cazzu_harlem.jpg','img/p_cazzu.jpg','img/g11.jpg','img/x_cazzu.jpg']},
-  {k:'roxette',t:'Roxette',v:'Movistar Arena',d:'Abr 2026',cover:'img/f_roxette.jpg',span:12,ar:'21/9',pos:'50% 60%',imgs:['img/f_roxette.jpg','img/ig_roxette.jpg']},
-  {k:'arcangel',t:'Arcángel',v:'Movistar Arena',d:'Ago 2026',cover:'img/ig_arcangel.jpg',span:4,sm:1,imgs:['img/ig_arcangel.jpg','img/p_arcangel.jpg','img/x_arcangel.jpg']},
-  {k:'ysya',t:'YSY A',v:'C Art Media',d:'Ago 2026',cover:'img/ig_ysya.jpg',span:4,sm:1,drop:'clamp(0px,5vw,80px)',imgs:['img/ig_ysya.jpg','img/hero.jpg','img/g4.jpg','img/x_ysya.jpg']},
-  {k:'vicoc',t:'Vico C',v:'Teatro Gran Rex',d:'2026',cover:'img/ig_vicoc.jpg',span:4,sm:1,imgs:['img/ig_vicoc.jpg','img/f_vicoc.jpg','img/g5.jpg','img/x_vicoc.jpg']},
-  {k:'rawayana',t:'Rawayana',v:'Movistar Arena',d:'Ago 2026',cover:'img/g1.jpg',span:7,ar:'3/2',imgs:['img/g1.jpg','img/g9.jpg','img/x_rawayana.jpg','img/ig_rawayana.jpg','img/d1.jpg']},
-  {k:'garrix',t:'Martin Garrix',v:'Movistar Arena',d:'May 2026',cover:'img/g2.jpg',span:5,ar:'4/5',imgs:['img/g2.jpg','img/g10.jpg','img/x_garrix.jpg','img/ig_garrix.jpg']},
-  {k:'lenny',t:'Lenny Tavárez y Justin Quiles',v:'Tecnópolis',d:'May 2026',cover:'img/g_lenny.jpg',span:4,sm:1,imgs:['img/g_lenny.jpg','img/g3.jpg','img/g12.jpg','img/x_lenny2.jpg','img/ig_lenny_quiles.jpg']},
-  {k:'manuelle',t:'Victor Manuelle',v:'Teatro Gran Rex',d:'Ago 2026',cover:'img/ig_victormanuelle.jpg',span:4,sm:1,drop:'clamp(0px,5vw,80px)',imgs:['img/ig_victormanuelle.jpg','img/g7.jpg','img/x_manuelle.jpg']},
-  {k:'canaveral',t:'Grupo Cañaveral',v:'Teatro Gran Rex',d:'Ago 2026',cover:'img/x_canaveral.jpg',span:4,sm:1,imgs:['img/x_canaveral.jpg','img/g8.jpg']}
-];
-var ALBUMS={};WORK.forEach(function(w){ALBUMS[w.k]={t:w.t,imgs:w.imgs}});
-// grilla alineada: filas parejas de 3 (o 2), destacados a lo ancho
-(function(){var run=[];function flush(){var n=run.length,r=n%3;run.forEach(function(w,i){w.drop=0;w.sm=0;if(r===2&&i>=n-2){w.span=6;w.ar='4/5'}else if(r===1&&i===n-1){w.span=12;w.ar='21/9'}else{w.span=4;w.ar='4/5';w.sm=1}});run=[]}
-WORK.forEach(function(w){if(w.span>=12){flush();w.drop=0}else run.push(w)});flush()})();
-document.getElementById('grid').innerHTML=WORK.map(function(w){
-  var st='--span:'+w.span+';'+(w.ar?'--ar:'+w.ar+';':'')+(w.pos?'--pos:'+w.pos+';':'')+(w.drop?'--drop:'+w.drop+';':'');
-  return '<button class="work'+(w.sm?' sm':'')+'" type="button" data-album="'+w.k+'" style="'+st+'"><div class="ph"><img src="'+w.cover+'" alt="'+esc(w.t)+' en '+esc(w.v)+'" loading="lazy"><span class="more">Ver álbum · '+w.imgs.length+'</span></div><div class="cap"><div><b>'+esc(w.t)+'</b><small>'+esc(w.v)+'</small></div><span>'+esc(w.d)+'</span></div></button>';
-}).join('');
+// grillas
+var ALBUMS={};
+function tile(w,cls,big){ALBUMS[w.k]=w;var c=w.cover||w.imgs[0];var n=Math.min(w.imgs.length,6);var dots='';for(var i=0;i<n;i++)dots+='<i'+(i===0?' class="on"':'')+'></i>';
+  return '<button class="tile'+(cls?' '+cls:'')+'" type="button" data-album="'+w.k+'" aria-label="'+esc(w.t)+', '+esc(w.v)+'. Ver álbum de '+w.imgs.length+' fotos"><img src="'+(big?full(c):th(c))+'" alt="" loading="lazy"><span class="tag lab">Cobertura · '+esc(w.d)+'</span><span class="ti"><b>'+esc(w.t)+'</b><small>'+esc(w.v)+'</small></span><span class="dots">'+dots+'</span></button>'}
+document.getElementById('fav').innerHTML=DATA.fav.map(function(w,i){return tile(w,i===0?'wide':'',true)}).join('');
+var NA=DATA.arch.length,r3=NA%3,r2=NA%2;
+document.getElementById('arch').innerHTML=DATA.arch.map(function(w,i){var c=[];if(r3===1&&i===NA-1)c.push('s6');if(r3===2&&i>=NA-2)c.push('s3');if(r2===1&&i===NA-1)c.push('s6m');return tile(w,c.join(' '),false)}).join('');
+var tot=0;DATA.fav.concat(DATA.arch).forEach(function(w){tot+=w.imgs.length});
+document.getElementById('archCount').textContent=DATA.arch.length+' coberturas · '+tot+' fotos';
+document.getElementById('statCob').textContent='+'+Math.max(60,Math.floor((DATA.fav.length+DATA.arch.length)/10)*10);
+document.getElementById('statFotos').textContent='+'+(Math.floor(tot/100)*100);
+// al pasar el mouse van pasando las fotos del álbum
+if(!reduce&&matchMedia('(hover:hover)').matches){
+  document.querySelectorAll('.tile').forEach(function(t){var w=ALBUMS[t.dataset.album],img=t.querySelector('img'),ds=t.querySelectorAll('.dots i'),first=img.src,i=0,tm=null;
+    var list=[w.cover||w.imgs[0]].concat(w.imgs.filter(function(x){return x!==(w.cover||w.imgs[0])})).slice(0,6);
+    t.addEventListener('mouseenter',function(){list.slice(1).forEach(function(x){var p=new Image();p.src=th(x)});clearInterval(tm);tm=setInterval(function(){i=(i+1)%list.length;img.src=i===0?first:th(list[i]);ds.forEach(function(d,j){d.classList.toggle('on',j===i)})},850)});
+    t.addEventListener('mouseleave',function(){clearInterval(tm);i=0;img.src=first;ds.forEach(function(d,j){d.classList.toggle('on',j===0)})});
+  });
+}
 
-// archivo
-var ARCH=[
-['Duki','Movistar Arena','img/ig_duki.jpg'],['Fito Páez','Movistar Arena','img/ig_fitopaez.jpg'],['Harry Styles','Estadio do Morumbi','img/ig_harrystyles.jpg'],['Bandalos Chinos','Movistar Arena','img/ig_bandaloschinos.jpg'],['El Kuelgue','Movistar Arena','img/ig_elkuelgue.jpg'],['Ozuna','Un Poco de Ruido','img/ig_ozuna.jpg'],['Billy Idol','Movistar Arena','img/ig_billyidol.jpg'],['Ciro y los Persas','Movistar Arena','img/ig_ciro.jpg'],['María Becerra','Dot Baires','img/ig_mariabecerra.jpg'],['Gotti','Movistar Arena','img/ig_gotti.jpg'],['Yandel','Sinfónico · Movistar Arena','img/ig_yandel.jpg'],['La Joaqui','Festival Polenta','img/ig_lajoaqui.jpg'],['Santiago Motorizado','Teatro Gran Rex','img/ig_santiagomotorizado.jpg'],['Louta','Festival Polenta','img/ig_louta.jpg'],['Neo Pistea','Estadio Obras','img/ig_neopistea.jpg'],['Los Fabulosos Cadillacs','Artlab','img/ig_lfc.jpg'],['Rayos Láser','La Trastienda','img/ig_rayoslaser.jpg'],['Marki','La Tangente','img/ig_marki.jpg'],['Juana Rozas','Festival Polenta','img/ig_juanarozas.jpg'],['Jack & Jack','Uniclub','img/ig_jackandjack.jpg'],['Párense de Manos','Huracán','img/ig_parensedemanos.jpg'],['Virus','Niceto',''],['Emmanuel Horvilleur','Complejo C',''],['Olivia Wald','La Tangente',''],['Louis Tomlinson','FITF World Tour',''],['Milky Chance','Complejo Art Media',''],['Feli Ruiz','Complejo Art Media',''],['Clara Cava','Camping BA',''],['Pet Shop Boys','Primavera Sound','']
-];
-document.getElementById('arch').innerHTML=ARCH.map(function(a,i){return '<div class="row'+(a[2]?' has':'')+'" data-img="'+a[2]+'"><span class="n">'+String(i+1).padStart(2,'0')+'</span><span class="t">'+esc(a[0])+'</span><span class="v">'+esc(a[1])+'</span></div>'}).join('');
-var peek=document.getElementById('peek');
-document.getElementById('arch').addEventListener('mousemove',function(e){
-  var r=e.target.closest('.row.has');if(!r){peek.classList.remove('show');return}
-  peek.style.backgroundImage='url("'+r.dataset.img+'")';peek.style.left=e.clientX+'px';peek.style.top=e.clientY+'px';peek.classList.add('show');
-});
-document.getElementById('arch').addEventListener('mouseleave',function(){peek.classList.remove('show')});
+// cursor
+var dot=document.getElementById('dot');
+if(matchMedia('(hover:hover)').matches){document.addEventListener('mousemove',function(e){dot.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)';dot.style.opacity=1;dot.classList.toggle('big',!!e.target.closest('.tile'))});document.addEventListener('mouseleave',function(){dot.style.opacity=0})}
 
 // sobre mí: cámara que se enciende
 var ME=[
@@ -374,6 +375,7 @@ document.getElementById('mePrev').addEventListener('click',function(){show(cur-1
 document.getElementById('meNext').addEventListener('click',function(){show(cur+1);auto()});
 auto();
 
+
 // proceso
 var STEPS=[['img/m01.jpg','Craneamos tu idea','Me contactás y armamos la idea con las referencias que más te gusten.'],['img/step_back.jpg','Te cubro el backstage','Camarines, pasillos y todo lo que pasa antes de salir.'],['img/m05.jpg','Credencial puesta','Todo listo para salir a la cobertura.'],['img/m15.jpg','El show','Foto y video en vivo, de principio a fin.'],['img/step_edicion.jpg','Post y edición en vivo','Material editado para redes, en el momento.']];
 var clipSvg=function(i){return '<svg class="clip" viewBox="0 0 28 72" aria-hidden="true" style="transform:rotate('+(i%2?6:-5)+'deg)"><defs><linearGradient id="cg'+i+'" x1="0" x2="1"><stop offset="0" stop-color="#8E959C"/><stop offset=".45" stop-color="#F4F6F8"/><stop offset="1" stop-color="#6B7178"/></linearGradient></defs><path d="M10 22 V58 a5 5 0 0 0 10 0 V10 a7 7 0 0 0 -14 0 V60 a8 8 0 0 0 16 0 V26" fill="none" stroke="url(#cg'+i+')" stroke-width="2.6" stroke-linecap="round"/></svg>'};
@@ -381,31 +383,28 @@ document.getElementById('steps').innerHTML=STEPS.map(function(s,i){return '<div 
 
 // álbum
 var lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbT=document.getElementById('lbThumbs'),lbCur=0,lbA=null,lbLast=null;
-function lbShow(i){var n=lbA.imgs.length;lbCur=(i+n)%n;lbImg.src=lbA.imgs[lbCur];lbImg.alt=lbA.t+', foto '+(lbCur+1);document.getElementById('lbCount').textContent=String(lbCur+1).padStart(2,'0')+' / '+String(n).padStart(2,'0');lbT.querySelectorAll('button').forEach(function(b,j){b.setAttribute('aria-current',j===lbCur?'true':'false')})}
-function lbOpen(k,from){lbA=ALBUMS[k];if(!lbA)return;lbLast=from;document.getElementById('lbTitle').textContent=lbA.t;lbT.innerHTML=lbA.imgs.map(function(s,j){return '<button type="button" aria-label="Ver foto '+(j+1)+'"><img src="'+s+'" alt="" loading="lazy"></button>'}).join('');lbT.querySelectorAll('button').forEach(function(b,j){b.addEventListener('click',function(){lbShow(j)})});lb.hidden=false;document.body.style.overflow='hidden';lbShow(0);document.getElementById('lbClose').focus()}
+function lbShow(i){var n=lbA.imgs.length;lbCur=(i+n)%n;lbImg.src=full(lbA.imgs[lbCur]);lbImg.alt=lbA.t+', foto '+(lbCur+1);document.getElementById('lbCount').textContent=String(lbCur+1).padStart(2,'0')+' / '+String(n).padStart(2,'0');
+  lbT.querySelectorAll('button').forEach(function(b,j){b.setAttribute('aria-current',j===lbCur?'true':'false')});var cb=lbT.children[lbCur];if(cb)cb.scrollIntoView({block:'nearest',inline:'center'});
+  var nx=new Image();nx.src=full(lbA.imgs[(lbCur+1)%n])}
+function lbOpen(k,from){lbA=ALBUMS[k];if(!lbA)return;lbLast=from;document.getElementById('lbTitle').textContent=lbA.t;document.getElementById('lbSub').textContent=lbA.v+' · '+lbA.d;
+  lbT.innerHTML=lbA.imgs.map(function(s,j){return '<button type="button" aria-label="Ver foto '+(j+1)+'"><img src="'+th(s)+'" alt="" loading="lazy"></button>'}).join('');
+  lbT.querySelectorAll('button').forEach(function(b,j){b.addEventListener('click',function(){lbShow(j)})});
+  lb.hidden=false;document.body.style.overflow='hidden';lbShow(lbA.cover?Math.max(0,lbA.imgs.indexOf(lbA.cover)):0);document.getElementById('lbClose').focus()}
 function lbClose(){lb.hidden=true;document.body.style.overflow='';if(lbLast)lbLast.focus()}
 document.addEventListener('click',function(e){var a=e.target.closest('[data-album]');if(!a)return;e.preventDefault();lbOpen(a.dataset.album,a)});
 document.getElementById('lbClose').addEventListener('click',lbClose);
 document.getElementById('lbPrev').addEventListener('click',function(){lbShow(lbCur-1)});
 document.getElementById('lbNext').addEventListener('click',function(){lbShow(lbCur+1)});
-lb.addEventListener('keydown',function(e){if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')lbShow(lbCur+1);if(e.key==='ArrowLeft')lbShow(lbCur-1)});
+document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')lbShow(lbCur+1);if(e.key==='ArrowLeft')lbShow(lbCur-1)});
 var tx=null;lbImg.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
 lbImg.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)lbShow(lbCur+(dx<0?1:-1));tx=null});
 
 // copiar mail
-document.getElementById('copyMail').addEventListener('click',function(){
-  var b=this,t='lndelfina9@gmail.com';
-  var done=function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar mail'},1600)};
-  var fb=function(){var r=document.createRange();r.selectNodeContents(document.getElementById('mail'));var s=getSelection();s.removeAllRanges();s.addRange(r)};
-  try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}
-});
+document.getElementById('copyMail').addEventListener('click',function(){var b=this,t='lndelfina9@gmail.com';var done=function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar mail'},1600)};
+  var fb=function(){var r=document.createRange();r.selectNodeContents(document.getElementById('mail'));var s=getSelection();s.removeAllRanges();s.addRange(r)};try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}});
 
 // reloj
-var clk=document.getElementById('clock');
-function tick(){try{clk.textContent=new Intl.DateTimeFormat('es-AR',{timeZone:'America/Argentina/Buenos_Aires',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}catch(e){}}
-tick();setInterval(tick,30000);
-
+var clk=document.getElementById('clock');function tick(){try{clk.textContent=new Intl.DateTimeFormat('es-AR',{timeZone:'America/Argentina/Buenos_Aires',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}catch(e){}}tick();setInterval(tick,30000);
 </script>
-
 </body>
 </html>
