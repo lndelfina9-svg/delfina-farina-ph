@@ -190,8 +190,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .note p{margin:14px 0 18px;font-size:17px;opacity:.8}
 .note .addr{display:block;font-size:clamp(17px,1.8vw,22px);font-weight:600;letter-spacing:-.01em;margin-bottom:16px;word-break:break-all}
 .note .cta{display:inline-flex;gap:8px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:14px;border-bottom:2px solid currentColor;padding-bottom:4px}
-.snap{position:relative;width:clamp(170px,22vw,260px);margin:0;transform:rotate(5deg);background:#fff;padding:7px 7px 7px;border-radius:6px;box-shadow:0 14px 30px -10px rgba(0,0,0,.35)}
-.snap img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:60% 50%;border-radius:3px}
+.snap{position:relative;width:clamp(150px,18vw,210px);margin:0;transform:rotate(5deg);background:#fff;padding:7px 7px 7px;border-radius:6px;box-shadow:0 14px 30px -10px rgba(0,0,0,.35)}
+.snap img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%;border-radius:3px}
 .snap::before{content:"";position:absolute;top:-12px;left:50%;width:74px;height:24px;margin-left:-37px;background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.06);transform:rotate(-4deg);backdrop-filter:blur(2px)}
 @media (max-width:560px){.nrow{grid-template-columns:1fr}.snap{justify-self:end;margin-top:-6px}}
 .tabs{display:grid;grid-template-columns:repeat(3,1fr);margin:clamp(28px,4vw,40px) calc(-1 * clamp(24px,4vw,48px)) 0;border-top:2px dashed rgba(42,13,18,.35)}
@@ -299,7 +299,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
           <span class="addr">lndelfina9@gmail.com</span>
           <a class="cta" href="mailto:lndelfina9@gmail.com">Escribime ↗</a>
         </div>
-        <figure class="snap"><img src="img/m07.jpg" alt="Delfi sacando fotos en un recital" loading="lazy"></figure>
+        <figure class="snap"><img src="img/m01.jpg" alt="Delfi sentada en las butacas del Teatro Gran Rex" loading="lazy"></figure>
       </div>
       <div class="tabs">
         <a href="mailto:lndelfina9@gmail.com"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span>Mandame un mail</a>
@@ -369,7 +369,7 @@ addEventListener('resize',layout);
 
 
 // cómo laburo
-var STEPS=[['img/m01.jpg','Craneamos la idea','Me contactás y armamos la propuesta con las referencias que más te gusten.'],['img/step_back.jpg','Backstage','Camarines, pasillos y todo lo que pasa antes de salir.'],['img/m05.jpg','Credencial puesta','Llego con tiempo y con todo listo para la cobertura.'],['img/m15.jpg','El show','Foto y video en vivo, de principio a fin.'],['img/step_edicion.jpg','Edición en vivo','Material editado para redes, en el momento.']];
+var STEPS=[['img/m07.jpg','Craneamos la idea','Me contactás y armamos la propuesta con las referencias que más te gusten.'],['img/step_back.jpg','Backstage','Camarines, pasillos y todo lo que pasa antes de salir.'],['img/m05.jpg','Credencial puesta','Llego con tiempo y con todo listo para la cobertura.'],['img/m15.jpg','El show','Foto y video en vivo, de principio a fin.'],['img/step_edicion.jpg','Edición en vivo','Material editado para redes, en el momento.']];
 var arrow='<svg class="arrow" viewBox="0 0 60 40" aria-hidden="true"><path d="M2 28 C 18 6, 36 6, 52 20" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/><path d="M45 13 L53 21 L43 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 document.getElementById('steps').innerHTML=STEPS.map(function(s,i){return '<div class="step"><span class="ph"><img src="'+B+s[0]+'" alt="'+esc(s[1])+'" loading="lazy"><span class="n">0'+(i+1)+'</span></span><b>'+esc(s[1])+'</b><p>'+esc(s[2])+'</p>'+arrow+'</div>'}).join('');
 
